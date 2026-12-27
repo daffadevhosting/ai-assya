@@ -64,4 +64,21 @@ ion-app {
     ion-split-pane {
       --side-width: 320px; --side-max-width: 360px; --border: 1px solid #e2e8f0;
     }
+
+    .phone-only {
+      display: block !important;
+    }
+    .desk-only {
+      display: none !important;
+    }
+
+    @media (max-width: 767px) {
+      .desk-only {
+        display: block !important;
+      }
+
+      .phone-only {
+        display: none !important;
+      }
+    }
   </style>
